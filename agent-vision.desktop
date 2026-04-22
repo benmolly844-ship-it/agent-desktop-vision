@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Agent Desktop Vision
+Comment=AI Screenshot Capture Service
+Exec=/home/bento11/.openclaw/workspace/agents/kimi/tools/agent-desktop-vision/start.sh
+Type=Application
+Terminal=true
+Icon=camera
+Categories=Utility;

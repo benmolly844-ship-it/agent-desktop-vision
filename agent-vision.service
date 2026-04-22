@@ -1,0 +1,15 @@
+[Unit]
+Description=Agent Desktop Vision Screenshot Service
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.openclaw/workspace/agents/kimi/tools/agent-desktop-vision/start.sh
+Restart=always
+RestartSec=5
+Environment=DISPLAY=:0
+Environment=AGENT_VISION_API_KEY=agent-vision-local
+Environment=AGENT_VISION_PORT=8765
+
+[Install]
+WantedBy=default.target
